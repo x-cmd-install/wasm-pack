@@ -48,12 +48,12 @@ Total: **7,994** lines of code across **73** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 3 | 2 | 0 | 0 | 3 |
-| last60d | 2026-10-05 | 1 | 13 | 2 | 1 | 2 | 34 |
-| 90d | 2026-09-05 | 1 | 15 | 2 | 2 | 4 | 34 |
-| last180d | 2026-06-07 | 1 | 20 | 2 | 5 | 5 | 40 |
-| 360d | 2025-12-09 | 3 | 43 | 5 | 14 | 12 | 63 |
-| last720d | 2024-12-14 | 3 | 59 | 20 | 30 | 45 | 117 |
+| 30d | 2026-11-05 | 0 | 3 | 2 | 0 | 0 | 3 |
+| last60d | 2026-10-06 | 1 | 13 | 2 | 1 | 2 | 34 |
+| 90d | 2026-09-06 | 1 | 15 | 2 | 2 | 4 | 34 |
+| last180d | 2026-06-08 | 1 | 19 | 2 | 5 | 5 | 40 |
+| 360d | 2025-12-10 | 3 | 43 | 5 | 14 | 12 | 63 |
+| last720d | 2024-12-15 | 3 | 59 | 20 | 29 | 44 | 117 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for wasm-pack lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:14:39Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:16:44Z._
