@@ -38,7 +38,7 @@ Total: **7,994** lines of code across **73** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,317 · **Forks**: 495 · **Open issues**: 933 · **Contributors**: 159
+- **Stars**: 7,317 · **Forks**: 494 · **Open issues**: 933 · **Contributors**: 159
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **7,994** lines of code across **73** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 2 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 1 | 13 | 2 | 1 | 2 | 34 |
-| 90d | 2026-09-09 | 1 | 15 | 2 | 2 | 4 | 34 |
-| last180d | 2026-06-11 | 1 | 19 | 2 | 5 | 5 | 39 |
-| 360d | 2025-12-13 | 3 | 43 | 5 | 14 | 11 | 62 |
-| last720d | 2024-12-18 | 3 | 59 | 20 | 29 | 44 | 117 |
+| 30d | 2026-11-09 | 0 | 1 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 1 | 13 | 2 | 1 | 2 | 34 |
+| 90d | 2026-09-10 | 1 | 15 | 2 | 2 | 4 | 34 |
+| last180d | 2026-06-12 | 1 | 19 | 2 | 5 | 4 | 39 |
+| 360d | 2025-12-14 | 3 | 43 | 5 | 13 | 11 | 62 |
+| last720d | 2024-12-19 | 3 | 59 | 20 | 29 | 44 | 117 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for wasm-pack lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:44:29Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:24:23Z._
