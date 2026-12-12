@@ -38,7 +38,7 @@ Total: **7,994** lines of code across **73** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,318 · **Forks**: 496 · **Open issues**: 934 · **Contributors**: 159
+- **Stars**: 7,317 · **Forks**: 497 · **Open issues**: 934 · **Contributors**: 159
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **7,994** lines of code across **73** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last60d | 2026-10-12 | 1 | 13 | 4 | 1 | 3 | 34 |
-| 90d | 2026-09-12 | 1 | 15 | 4 | 2 | 4 | 34 |
-| last180d | 2026-06-14 | 1 | 19 | 4 | 5 | 5 | 39 |
-| 360d | 2025-12-16 | 3 | 42 | 7 | 13 | 12 | 62 |
-| last720d | 2024-12-21 | 3 | 59 | 22 | 29 | 45 | 117 |
+| 30d | 2026-11-12 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-13 | 1 | 13 | 4 | 1 | 3 | 34 |
+| 90d | 2026-09-13 | 1 | 15 | 4 | 2 | 4 | 34 |
+| last180d | 2026-06-15 | 1 | 19 | 4 | 5 | 5 | 39 |
+| 360d | 2025-12-17 | 3 | 42 | 7 | 13 | 12 | 62 |
+| last720d | 2024-12-22 | 3 | 59 | 22 | 29 | 45 | 117 |
 
 ## Release assets
 
@@ -68,19 +68,6 @@ Total: **7,994** lines of code across **73** files in the top 5 languages.
 | [wasm-pack-v0.15.1-x86_64-pc-windows-msvc.tar.gz](https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-x86_64-pc-windows-msvc.tar.gz) | 2.2 MiB | `native/win/x64` |
 | [wasm-pack-v0.15.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-x86_64-unknown-linux-musl.tar.gz) | 2.8 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **48** distros on [repology.org](https://repology.org/project/wasm-pack). **29** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.15.1` | ✅ latest |
-| Arch | `0.15.1` | ✅ latest |
-| Homebrew | `0.15.1` | ✅ latest |
-| Nix unstable | `0.15.1` | ✅ latest |
-| Alpine edge | `0.15.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.13.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for wasm-pack lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wasm-pack` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +77,4 @@ Install metadata for wasm-pack lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:04:52Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:32:40Z._
