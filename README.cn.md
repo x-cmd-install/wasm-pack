@@ -38,7 +38,7 @@ x install wasm-pack
 
 ## 流行度
 
-- **Star**: 7,320 · **Fork**: 496 · **开放 issue**: 934 · **贡献者**: 159
+- **Star**: 7,323 · **Fork**: 496 · **开放 issue**: 934 · **贡献者**: 159
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install wasm-pack
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 1 | 7 | 0 | 1 | 1 |
-| last60d | 2026-11-02 | 1 | 4 | 8 | 0 | 1 | 4 |
-| 90d | 2026-10-03 | 2 | 14 | 8 | 2 | 2 | 35 |
-| last180d | 2026-07-05 | 2 | 19 | 8 | 4 | 4 | 40 |
-| 360d | 2026-01-06 | 4 | 42 | 10 | 14 | 10 | 63 |
-| last720d | 2025-01-11 | 4 | 60 | 24 | 28 | 41 | 118 |
+| 30d | 2026-12-03 | 1 | 1 | 7 | 0 | 1 | 1 |
+| last60d | 2026-11-03 | 1 | 4 | 8 | 0 | 1 | 4 |
+| 90d | 2026-10-04 | 2 | 14 | 8 | 2 | 2 | 35 |
+| last180d | 2026-07-06 | 2 | 18 | 8 | 4 | 4 | 40 |
+| 360d | 2026-01-07 | 4 | 42 | 10 | 14 | 10 | 63 |
+| last720d | 2025-01-12 | 4 | 60 | 24 | 28 | 41 | 118 |
 
 ## Release 资产
 
@@ -68,6 +68,20 @@ x install wasm-pack
 | [wasm-pack-v0.15.2-x86_64-pc-windows-msvc.tar.gz](https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-x86_64-pc-windows-msvc.tar.gz) | 2.5 MiB | `native/win/x64` |
 | [wasm-pack-v0.15.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-x86_64-unknown-linux-musl.tar.gz) | 3.2 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/wasm-pack) 上共有 **52** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**35** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.15.1` | ⚠️ outdated |
+| Debian 14 | `0.15.1` | ⚠️ outdated |
+| Arch | `0.15.1` | ⚠️ outdated |
+| Homebrew | `0.15.2` | ✅ latest |
+| Nix unstable | `0.15.2` | ✅ latest |
+| Alpine edge | `0.15.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.13.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 wasm-pack 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `wasm-pack` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +91,4 @@ wasm-pack 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:40:28Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:24:11Z._
