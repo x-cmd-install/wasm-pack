@@ -1,16 +1,3 @@
-- repo: alpine_3_23
-  subrepo: community
-  srcname: wasm-pack
-  binname: wasm-pack
-  visiblename: wasm-pack
-  version: 0.13.0
-  origversion: 0.13.0-r1
-  status: outdated
-  summary: rust to wasm build tool
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: wasm-pack
@@ -76,6 +63,19 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: wasm-pack
+  binname: wasm-pack
+  visiblename: wasm-pack
+  version: 0.13.0
+  origversion: 0.13.0-r1
+  status: outdated
+  summary: rust to wasm build tool
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_24
   subrepo: community
   srcname: wasm-pack
@@ -123,7 +123,7 @@
   visiblename: wasm-pack
   version: 0.15.1
   origversion: 0.15.1-alt1
-  status: newest
+  status: outdated
   summary: Rust to WebAssembly workflow tool
   maintainers:
     - lav@altlinux.org
@@ -138,7 +138,7 @@
   visiblename: wasm-pack
   version: 0.15.1
   origversion: 0.15.1-1
-  status: newest
+  status: outdated
   summary: Your favorite rust -> wasm workflow tool!
   licenses:
     - MIT
@@ -147,8 +147,8 @@
   srcname: wasm-pack-bin
   binname: wasm-pack-bin
   visiblename: wasm-pack-bin
-  version: 0.15.1
-  origversion: 0.15.1-1
+  version: 0.15.2
+  origversion: 0.15.2-1
   status: newest
   summary: Your favorite Rust -> Wasm workflow tool
   maintainers:
@@ -172,7 +172,7 @@
 - repo: crates_io
   srcname: wasm-pack
   visiblename: wasm-pack
-  version: 0.15.1
+  version: 0.15.2
   origversion: null
   status: newest
   summary: "\U0001F4E6✨ your favorite rust -> wasm workflow tool!"
@@ -190,12 +190,25 @@
   subrepo: contrib
   srcname: wasm-pack
   visiblename: wasm-pack
-  version: 0.15.1
+  version: 0.15.2
   origversion: null
   status: newest
   summary: Your favorite rust -> wasm workflow tool!
   maintainers:
     - tbier@posteo.de
+- repo: debian_14
+  subrepo: forky/main
+  srcname: wasm-pack
+  binnames:
+    - wasm-pack
+  visiblename: wasm-pack
+  version: 0.15.1
+  origversion: 0.15.1+ds-2
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - javascript
 - repo: debian_unstable
   subrepo: sid/main
   srcname: wasm-pack
@@ -204,7 +217,7 @@
   visiblename: wasm-pack
   version: 0.15.1
   origversion: 0.15.1+ds-2
-  status: newest
+  status: outdated
   maintainers:
     - dr@jones.dk
   categories:
@@ -217,7 +230,7 @@
   visiblename: wasm-pack
   version: 0.15.1
   origversion: 0.15.1+ds-2
-  status: newest
+  status: outdated
   maintainers:
     - dr@jones.dk
   categories:
@@ -226,7 +239,7 @@
   srcname: www/wasm-pack
   binname: wasm-pack
   visiblename: www/wasm-pack
-  version: 0.15.1
+  version: 0.15.2
   origversion: null
   status: newest
   summary: Workflow tool for Rust-generated WebAssembly
@@ -237,7 +250,7 @@
 - repo: homebrew
   srcname: wasm-pack
   visiblename: wasm-pack
-  version: 0.15.1
+  version: 0.15.2
   origversion: null
   status: newest
   summary: Your favorite rust -> wasm workflow tool!
@@ -248,13 +261,26 @@
   origversion: null
   status: rolling
   summary: Your favorite rust -> wasm workflow tool!
+- repo: kali_rolling
+  subrepo: main
+  srcname: wasm-pack
+  binnames:
+    - wasm-pack
+  visiblename: wasm-pack
+  version: 0.15.1
+  origversion: 0.15.1+ds-2
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - javascript
 - repo: macports
   srcname: devel/wasm-pack
   binname: wasm-pack
   visiblename: wasm-pack
   version: 0.15.1
   origversion: null
-  status: newest
+  status: outdated
   summary: your favorite Rust -> WASM workflow tool!
   maintainers:
     - herbygillot@github
@@ -269,7 +295,7 @@
   visiblename: wasm-pack
   version: 0.15.1
   origversion: 0.15.1-1
-  status: newest
+  status: outdated
   summary: Your favorite rust -> wasm workflow tool!
   licenses:
     - MIT
@@ -281,7 +307,7 @@
   visiblename: wasm-pack
   version: 0.15.1
   origversion: 0.15.1-1
-  status: newest
+  status: outdated
   summary: Your favorite rust -> wasm workflow tool!
   licenses:
     - MIT
@@ -293,7 +319,7 @@
   visiblename: wasm-pack
   version: 0.15.1
   origversion: 0.15.1-1
-  status: newest
+  status: outdated
   summary: Your favorite rust -> wasm workflow tool!
   licenses:
     - MIT
@@ -304,7 +330,7 @@
   visiblename: mingw-w64-clang-x86_64-wasm-pack
   version: 0.15.1
   origversion: 0.15.1-1
-  status: newest
+  status: outdated
   summary: Your favorite rust -> wasm workflow tool! (mingw-w64)
   licenses:
     - spdx:MIT OR Apache-2.0
@@ -314,7 +340,17 @@
   visiblename: mingw-w64-clang-x86_64-wasm-pack-docs
   version: 0.15.1
   origversion: 0.15.1-1
-  status: newest
+  status: outdated
+  summary: Your favorite rust -> wasm workflow tool! (mingw-w64) (Documentation)
+  licenses:
+    - spdx:MIT OR Apache-2.0
+- repo: msys2_clangarm64
+  srcname: mingw-w64-wasm-pack
+  binname: mingw-w64-clang-aarch64-wasm-pack-docs
+  visiblename: mingw-w64-clang-aarch64-wasm-pack-docs
+  version: 0.15.1
+  origversion: 0.15.1-1
+  status: outdated
   summary: Your favorite rust -> wasm workflow tool! (mingw-w64) (Documentation)
   licenses:
     - spdx:MIT OR Apache-2.0
@@ -324,18 +360,8 @@
   visiblename: mingw-w64-clang-aarch64-wasm-pack
   version: 0.15.1
   origversion: 0.15.1-1
-  status: newest
+  status: outdated
   summary: Your favorite rust -> wasm workflow tool! (mingw-w64)
-  licenses:
-    - spdx:MIT OR Apache-2.0
-- repo: msys2_clangarm64
-  srcname: mingw-w64-wasm-pack
-  binname: mingw-w64-clang-aarch64-wasm-pack-docs
-  visiblename: mingw-w64-clang-aarch64-wasm-pack-docs
-  version: 0.15.1
-  origversion: 0.15.1-1
-  status: newest
-  summary: Your favorite rust -> wasm workflow tool! (mingw-w64) (Documentation)
   licenses:
     - spdx:MIT OR Apache-2.0
 - repo: msys2_ucrt64
@@ -344,7 +370,7 @@
   visiblename: mingw-w64-ucrt-x86_64-wasm-pack-docs
   version: 0.15.1
   origversion: 0.15.1-1
-  status: newest
+  status: outdated
   summary: Your favorite rust -> wasm workflow tool! (mingw-w64) (Documentation)
   licenses:
     - spdx:MIT OR Apache-2.0
@@ -354,7 +380,7 @@
   visiblename: mingw-w64-ucrt-x86_64-wasm-pack
   version: 0.15.1
   origversion: 0.15.1-1
-  status: newest
+  status: outdated
   summary: Your favorite rust -> wasm workflow tool! (mingw-w64)
   licenses:
     - spdx:MIT OR Apache-2.0
@@ -412,7 +438,7 @@
   visiblename: wasm-pack
   version: 0.15.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Utility that builds rust-generated WebAssembly package
   maintainers:
     - david@davidslab.com
@@ -423,7 +449,7 @@
 - repo: nix_stable_26_11
   srcname: wasm-pack
   visiblename: wasm-pack
-  version: 0.15.1
+  version: 0.15.2
   origversion: null
   status: newest
   summary: Utility that builds rust-generated WebAssembly package
@@ -433,7 +459,7 @@
 - repo: nix_unstable
   srcname: wasm-pack
   visiblename: wasm-pack
-  version: 0.15.1
+  version: 0.15.2
   origversion: null
   status: newest
   summary: Utility that builds rust-generated WebAssembly package
@@ -449,7 +475,7 @@
     - wasm-pack-debugsource
   visiblename: wasm-pack
   version: 0.13.1
-  origversion: 0.13.1-1.7
+  origversion: 0.13.1-1.8
   status: outdated
   summary: Your favorite Rust → Wasm workflow tool!
   licenses:
@@ -462,8 +488,8 @@
   binnames:
     - wasm-pack
   visiblename: wasm-pack
-  version: 0.15.0
-  origversion: 0.15.0+ds-2
+  version: 0.15.1
+  origversion: 0.15.1+ds-2
   status: outdated
   maintainers:
     - dr@jones.dk
@@ -473,8 +499,8 @@
   srcname: wasm-pack
   binname: wasm-pack
   visiblename: wasm-pack
-  version: 0.15.1
-  origversion: 0.15.1-1.fcrawhide
+  version: 0.15.2
+  origversion: 0.15.2-1.fcrawhide
   status: newest
   summary: Your favorite Rust → Wasm workflow tool!
   maintainers:
@@ -487,8 +513,8 @@
   srcname: wasm-pack
   binname: wasm-pack
   visiblename: wasm-pack
-  version: 0.15.1
-  origversion: 0.15.1-1.fcrawhide
+  version: 0.15.2
+  origversion: 0.15.2-1.fcrawhide
   status: newest
   summary: Your favorite Rust → Wasm workflow tool!
   maintainers:
@@ -501,8 +527,8 @@
   srcname: wasm-pack
   binname: wasm-pack-debuginfo
   visiblename: wasm-pack-debuginfo
-  version: 0.15.1
-  origversion: 0.15.1-1.fcrawhide
+  version: 0.15.2
+  origversion: 0.15.2-1.fcrawhide
   status: newest
   summary: Debug information for package wasm-pack
   maintainers:
@@ -515,8 +541,8 @@
   srcname: wasm-pack
   binname: wasm-pack-debuginfo
   visiblename: wasm-pack-debuginfo
-  version: 0.15.1
-  origversion: 0.15.1-1.fcrawhide
+  version: 0.15.2
+  origversion: 0.15.2-1.fcrawhide
   status: newest
   summary: Debug information for package wasm-pack
   maintainers:
@@ -529,8 +555,8 @@
   srcname: wasm-pack
   binname: wasm-pack-debugsource
   visiblename: wasm-pack-debugsource
-  version: 0.15.1
-  origversion: 0.15.1-1.fcrawhide
+  version: 0.15.2
+  origversion: 0.15.2-1.fcrawhide
   status: newest
   summary: Debug sources for package wasm-pack
   maintainers:
@@ -543,8 +569,8 @@
   srcname: wasm-pack
   binname: wasm-pack-debugsource
   visiblename: wasm-pack-debugsource
-  version: 0.15.1
-  origversion: 0.15.1-1.fcrawhide
+  version: 0.15.2
+  origversion: 0.15.2-1.fcrawhide
   status: newest
   summary: Debug sources for package wasm-pack
   maintainers:
@@ -574,8 +600,34 @@
   visiblename: wasm-pack
   version: 0.15.1
   origversion: 0.15.1+ds-2
-  status: newest
+  status: outdated
   maintainers:
     - dr@jones.dk
   categories:
     - universe/javascript
+- repo: vaur
+  srcname: wasm-pack-bin
+  binname: wasm-pack-bin
+  visiblename: wasm-pack-bin
+  version: 0.15.2
+  origversion: 0.15.2-1
+  status: newest
+  summary: Your favorite Rust -> Wasm workflow tool
+  maintainers:
+    - filmroellchen@aur
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: vaur
+  srcname: wasm-pack-git
+  binname: wasm-pack-git
+  visiblename: wasm-pack-git
+  version: 0.14.0.1390
+  origversion: 0.14.0.1390-1
+  status: rolling
+  summary: Your favorite rust -> wasm workflow tool!
+  maintainers:
+    - frostu8@aur
+  licenses:
+    - Apache
+    - MIT
